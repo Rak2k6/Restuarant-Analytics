@@ -1,0 +1,129 @@
+item_name,ingredient,qty_per_plate,unit
+Banana Leaf Parotta,Parotta,2.0,count
+Banana Leaf Parotta,Oil,5.0,ml
+Chicken 65,Chicken,166.0,g
+Chicken 65,Oil,24.0,ml
+Chicken 65,SpiceMix,6.0,g
+Chicken Briyani,Rice,214.0,g
+Chicken Briyani,Oil,22.0,ml
+Chicken Briyani,Onion,33.0,g
+Chicken Briyani,Tomato,47.0,g
+Chicken Briyani,GingerGarlicPaste,7.0,g
+Chicken Briyani,SpiceMix,4.0,g
+Chicken Briyani,Chicken,151.0,g
+Chicken Chukka,Oil,17.0,ml
+Chicken Chukka,Onion,50.0,g
+Chicken Chukka,SpiceMix,6.0,g
+Chicken Chukka,Chicken,163.0,g
+Chicken Fried Rice,Rice,262.0,g
+Chicken Fried Rice,Oil,13.0,ml
+Chicken Fried Rice,Onion,23.0,g
+Chicken Fried Rice,SchezwanSauce,12.0,g
+Chicken Fried Rice,SpiceMix,3.0,g
+Chicken Fried Rice,Carrot,20.0,g
+Chicken Fried Rice,Cabbage,17.0,g
+Chicken Fried Rice,Chicken,70.0,g
+Chicken Kothu Parotta,Parotta,1.0,count
+Chicken Kothu Parotta,Oil,11.0,ml
+Chicken Kothu Parotta,Onion,43.0,g
+Chicken Kothu Parotta,SpiceMix,4.0,g
+Chicken Kothu Parotta,Chicken,84.0,g
+Chicken Lollypop,Chicken,205.0,g
+Chicken Lollypop,Oil,27.0,ml
+Chicken Lollypop,SpiceMix,6.0,g
+Chicken Murthapa,Oil,12.0,ml
+Chicken Murthapa,SpiceMix,2.0,g
+Chicken Murthapa,Onion,17.0,g
+Dosai,DosaBatter,167.0,g
+Dosai,Oil,9.0,ml
+Dosai,CoconutChutney,21.0,g
+Egg Briyani,Rice,248.0,g
+Egg Briyani,Oil,22.0,ml
+Egg Briyani,Onion,41.0,g
+Egg Briyani,Tomato,45.0,g
+Egg Briyani,GingerGarlicPaste,6.0,g
+Egg Briyani,SpiceMix,8.0,g
+Egg Briyani,Egg,1.0,count
+Egg Fried Rice,Rice,256.0,g
+Egg Fried Rice,Oil,11.0,ml
+Egg Fried Rice,Onion,22.0,g
+Egg Fried Rice,SchezwanSauce,14.0,g
+Egg Fried Rice,SpiceMix,3.0,g
+Egg Fried Rice,Carrot,27.0,g
+Egg Fried Rice,Cabbage,23.0,g
+Egg Fried Rice,Egg,1.0,count
+Ghee Roast,DosaBatter,191.0,g
+Ghee Roast,Ghee,17.0,ml
+Ghee Roast,CoconutChutney,23.0,g
+Gobi Fried Rice,Rice,229.0,g
+Gobi Fried Rice,Oil,12.0,ml
+Gobi Fried Rice,Onion,34.0,g
+Gobi Fried Rice,SchezwanSauce,0.0,g
+Gobi Fried Rice,SpiceMix,4.0,g
+Gobi Fried Rice,Carrot,13.0,g
+Gobi Fried Rice,Cabbage,24.0,g
+Gobi Fried Rice,Gobi,120.0,g
+Gobi Manchurian,Oil,23.0,ml
+Gobi Manchurian,Onion,42.0,g
+Gobi Manchurian,SchezwanSauce,15.0,g
+Gobi Manchurian,SpiceMix,5.0,g
+Gobi Manchurian,Gobi,152.0,g
+Idly,IdlyBatter,113.0,g
+Idly,CoconutChutney,38.0,g
+Kothu Parotta,Parotta,1.0,count
+Kothu Parotta,Oil,7.0,ml
+Kothu Parotta,Onion,22.0,g
+Kothu Parotta,SpiceMix,3.0,g
+Kushka,Oil,15.0,ml
+Kushka,SpiceMix,2.0,g
+Kushka,Onion,26.0,g
+Meals-Non Veg,Oil,9.0,ml
+Meals-Non Veg,SpiceMix,4.0,g
+Meals-Non Veg,Onion,26.0,g
+Meals-Veg,Oil,11.0,ml
+Meals-Veg,SpiceMix,2.0,g
+Meals-Veg,Onion,29.0,g
+Mushroom Fried Rice,Rice,253.0,g
+Mushroom Fried Rice,Oil,17.0,ml
+Mushroom Fried Rice,Onion,33.0,g
+Mushroom Fried Rice,SchezwanSauce,2.0,g
+Mushroom Fried Rice,SpiceMix,5.0,g
+Mushroom Fried Rice,Carrot,22.0,g
+Mushroom Fried Rice,Cabbage,24.0,g
+Mushroom Fried Rice,Mushroom,65.0,g
+Mutton Chukka,Oil,11.0,ml
+Mutton Chukka,Onion,51.0,g
+Mutton Chukka,SpiceMix,7.0,g
+Paneer Fried Rice,Rice,234.0,g
+Paneer Fried Rice,Oil,16.0,ml
+Paneer Fried Rice,Onion,45.0,g
+Paneer Fried Rice,SchezwanSauce,5.0,g
+Paneer Fried Rice,SpiceMix,5.0,g
+Paneer Fried Rice,Carrot,15.0,g
+Paneer Fried Rice,Cabbage,14.0,g
+Paneer Manchurian,Oil,20.0,ml
+Paneer Manchurian,Onion,39.0,g
+Paneer Manchurian,SchezwanSauce,12.0,g
+Paneer Manchurian,SpiceMix,5.0,g
+Paneer Manchurian,Paneer,135.0,g
+Parotta,Parotta,1.0,count
+Parotta,Oil,10.0,ml
+Prawn Fry,Oil,8.0,ml
+Prawn Fry,SpiceMix,5.0,g
+Prawn Fry,Onion,34.0,g
+Schezwan Chicken Fried Rice,Rice,262.0,g
+Schezwan Chicken Fried Rice,Oil,14.0,ml
+Schezwan Chicken Fried Rice,Onion,34.0,g
+Schezwan Chicken Fried Rice,SchezwanSauce,10.0,g
+Schezwan Chicken Fried Rice,SpiceMix,3.0,g
+Schezwan Chicken Fried Rice,Carrot,25.0,g
+Schezwan Chicken Fried Rice,Cabbage,21.0,g
+Schezwan Chicken Fried Rice,Chicken,87.0,g
+Veg Fried Rice,Rice,240.0,g
+Veg Fried Rice,Oil,13.0,ml
+Veg Fried Rice,Onion,21.0,g
+Veg Fried Rice,SchezwanSauce,2.0,g
+Veg Fried Rice,SpiceMix,2.0,g
+Veg Fried Rice,Carrot,12.0,g
+Veg Fried Rice,Cabbage,18.0,g
+Veg Fried Rice,Capsicum,20.0,g
