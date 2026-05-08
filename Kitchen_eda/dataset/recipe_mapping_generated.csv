@@ -1,129 +1,163 @@
 item_name,ingredient,qty_per_plate,unit
-Banana Leaf Parotta,Parotta,2.0,count
-Banana Leaf Parotta,Oil,5.0,ml
-Chicken 65,Chicken,166.0,g
-Chicken 65,Oil,24.0,ml
-Chicken 65,SpiceMix,6.0,g
-Chicken Briyani,Rice,214.0,g
-Chicken Briyani,Oil,22.0,ml
-Chicken Briyani,Onion,33.0,g
-Chicken Briyani,Tomato,47.0,g
-Chicken Briyani,GingerGarlicPaste,7.0,g
-Chicken Briyani,SpiceMix,4.0,g
-Chicken Briyani,Chicken,151.0,g
-Chicken Chukka,Oil,17.0,ml
-Chicken Chukka,Onion,50.0,g
-Chicken Chukka,SpiceMix,6.0,g
-Chicken Chukka,Chicken,163.0,g
-Chicken Fried Rice,Rice,262.0,g
-Chicken Fried Rice,Oil,13.0,ml
-Chicken Fried Rice,Onion,23.0,g
-Chicken Fried Rice,SchezwanSauce,12.0,g
-Chicken Fried Rice,SpiceMix,3.0,g
-Chicken Fried Rice,Carrot,20.0,g
-Chicken Fried Rice,Cabbage,17.0,g
-Chicken Fried Rice,Chicken,70.0,g
-Chicken Kothu Parotta,Parotta,1.0,count
-Chicken Kothu Parotta,Oil,11.0,ml
-Chicken Kothu Parotta,Onion,43.0,g
-Chicken Kothu Parotta,SpiceMix,4.0,g
-Chicken Kothu Parotta,Chicken,84.0,g
-Chicken Lollypop,Chicken,205.0,g
-Chicken Lollypop,Oil,27.0,ml
-Chicken Lollypop,SpiceMix,6.0,g
-Chicken Murthapa,Oil,12.0,ml
-Chicken Murthapa,SpiceMix,2.0,g
-Chicken Murthapa,Onion,17.0,g
-Dosai,DosaBatter,167.0,g
-Dosai,Oil,9.0,ml
-Dosai,CoconutChutney,21.0,g
-Egg Briyani,Rice,248.0,g
-Egg Briyani,Oil,22.0,ml
-Egg Briyani,Onion,41.0,g
-Egg Briyani,Tomato,45.0,g
-Egg Briyani,GingerGarlicPaste,6.0,g
-Egg Briyani,SpiceMix,8.0,g
-Egg Briyani,Egg,1.0,count
-Egg Fried Rice,Rice,256.0,g
-Egg Fried Rice,Oil,11.0,ml
-Egg Fried Rice,Onion,22.0,g
-Egg Fried Rice,SchezwanSauce,14.0,g
-Egg Fried Rice,SpiceMix,3.0,g
-Egg Fried Rice,Carrot,27.0,g
-Egg Fried Rice,Cabbage,23.0,g
-Egg Fried Rice,Egg,1.0,count
-Ghee Roast,DosaBatter,191.0,g
-Ghee Roast,Ghee,17.0,ml
-Ghee Roast,CoconutChutney,23.0,g
-Gobi Fried Rice,Rice,229.0,g
-Gobi Fried Rice,Oil,12.0,ml
-Gobi Fried Rice,Onion,34.0,g
-Gobi Fried Rice,SchezwanSauce,0.0,g
-Gobi Fried Rice,SpiceMix,4.0,g
-Gobi Fried Rice,Carrot,13.0,g
-Gobi Fried Rice,Cabbage,24.0,g
-Gobi Fried Rice,Gobi,120.0,g
-Gobi Manchurian,Oil,23.0,ml
-Gobi Manchurian,Onion,42.0,g
-Gobi Manchurian,SchezwanSauce,15.0,g
-Gobi Manchurian,SpiceMix,5.0,g
-Gobi Manchurian,Gobi,152.0,g
-Idly,IdlyBatter,113.0,g
-Idly,CoconutChutney,38.0,g
-Kothu Parotta,Parotta,1.0,count
-Kothu Parotta,Oil,7.0,ml
-Kothu Parotta,Onion,22.0,g
-Kothu Parotta,SpiceMix,3.0,g
-Kushka,Oil,15.0,ml
-Kushka,SpiceMix,2.0,g
-Kushka,Onion,26.0,g
-Meals-Non Veg,Oil,9.0,ml
-Meals-Non Veg,SpiceMix,4.0,g
-Meals-Non Veg,Onion,26.0,g
-Meals-Veg,Oil,11.0,ml
-Meals-Veg,SpiceMix,2.0,g
-Meals-Veg,Onion,29.0,g
-Mushroom Fried Rice,Rice,253.0,g
-Mushroom Fried Rice,Oil,17.0,ml
-Mushroom Fried Rice,Onion,33.0,g
-Mushroom Fried Rice,SchezwanSauce,2.0,g
-Mushroom Fried Rice,SpiceMix,5.0,g
-Mushroom Fried Rice,Carrot,22.0,g
-Mushroom Fried Rice,Cabbage,24.0,g
-Mushroom Fried Rice,Mushroom,65.0,g
-Mutton Chukka,Oil,11.0,ml
-Mutton Chukka,Onion,51.0,g
-Mutton Chukka,SpiceMix,7.0,g
-Paneer Fried Rice,Rice,234.0,g
-Paneer Fried Rice,Oil,16.0,ml
-Paneer Fried Rice,Onion,45.0,g
-Paneer Fried Rice,SchezwanSauce,5.0,g
-Paneer Fried Rice,SpiceMix,5.0,g
-Paneer Fried Rice,Carrot,15.0,g
-Paneer Fried Rice,Cabbage,14.0,g
-Paneer Manchurian,Oil,20.0,ml
-Paneer Manchurian,Onion,39.0,g
-Paneer Manchurian,SchezwanSauce,12.0,g
-Paneer Manchurian,SpiceMix,5.0,g
-Paneer Manchurian,Paneer,135.0,g
-Parotta,Parotta,1.0,count
-Parotta,Oil,10.0,ml
-Prawn Fry,Oil,8.0,ml
-Prawn Fry,SpiceMix,5.0,g
-Prawn Fry,Onion,34.0,g
-Schezwan Chicken Fried Rice,Rice,262.0,g
-Schezwan Chicken Fried Rice,Oil,14.0,ml
-Schezwan Chicken Fried Rice,Onion,34.0,g
-Schezwan Chicken Fried Rice,SchezwanSauce,10.0,g
-Schezwan Chicken Fried Rice,SpiceMix,3.0,g
-Schezwan Chicken Fried Rice,Carrot,25.0,g
-Schezwan Chicken Fried Rice,Cabbage,21.0,g
-Schezwan Chicken Fried Rice,Chicken,87.0,g
-Veg Fried Rice,Rice,240.0,g
-Veg Fried Rice,Oil,13.0,ml
-Veg Fried Rice,Onion,21.0,g
-Veg Fried Rice,SchezwanSauce,2.0,g
-Veg Fried Rice,SpiceMix,2.0,g
-Veg Fried Rice,Carrot,12.0,g
-Veg Fried Rice,Cabbage,18.0,g
-Veg Fried Rice,Capsicum,20.0,g
+Banana Leaf Parotta,Parotta,1,count
+Banana Leaf Parotta,Salna,136,ml
+Banana Leaf Parotta,Oil,9,ml
+Chicken 65,Chicken,214,g
+Chicken 65,Oil,32,ml
+Chicken 65,SpiceMix,7,g
+Chicken Briyani,Rice,297,g
+Chicken Briyani,Oil,22,ml
+Chicken Briyani,Onion,39,g
+Chicken Briyani,Tomato,22,g
+Chicken Briyani,GingerGarlicPaste,8,g
+Chicken Briyani,SpiceMix,7,g
+Chicken Briyani,Curd,82,ml
+Chicken Briyani,Chicken,213,g
+Chicken Chukka,Oil,10,ml
+Chicken Chukka,Onion,42,g
+Chicken Chukka,SpiceMix,8,g
+Chicken Chukka,Chicken,173,g
+Chicken Fried Rice,Rice,299,g
+Chicken Fried Rice,Oil,9,ml
+Chicken Fried Rice,Onion,38,g
+Chicken Fried Rice,SpiceMix,7,g
+Chicken Fried Rice,SoySauce,8,ml
+Chicken Fried Rice,ChilliSauce,8,ml
+Chicken Fried Rice,Cabbage,23,g
+Chicken Fried Rice,Carrot,27,g
+Chicken Fried Rice,Chicken,97,g
+Chicken Kothu Parotta,Parotta,1,count
+Chicken Kothu Parotta,Oil,15,ml
+Chicken Kothu Parotta,Onion,40,g
+Chicken Kothu Parotta,SpiceMix,5,g
+Chicken Kothu Parotta,Egg,1,count
+Chicken Kothu Parotta,Chicken,110,g
+Chicken Lollypop,Chicken,226,g
+Chicken Lollypop,Oil,30,ml
+Chicken Lollypop,SpiceMix,7,g
+Chicken Murthapa,Chicken,219,g
+Chicken Murthapa,Oil,22,ml
+Chicken Murthapa,SpiceMix,8,g
+Chicken Murthapa,Onion,41,g
+Dosai,DosaBatter,187,g
+Dosai,Oil,7,ml
+Dosai,CoconutChutney,44,g
+Dosai,Sambar,107,ml
+Egg Briyani,Rice,241,g
+Egg Briyani,Oil,22,ml
+Egg Briyani,Onion,36,g
+Egg Briyani,Tomato,54,g
+Egg Briyani,GingerGarlicPaste,11,g
+Egg Briyani,SpiceMix,6,g
+Egg Briyani,Curd,32,ml
+Egg Briyani,Egg,1,count
+Egg Fried Rice,Rice,264,g
+Egg Fried Rice,Oil,8,ml
+Egg Fried Rice,Onion,25,g
+Egg Fried Rice,SpiceMix,5,g
+Egg Fried Rice,SoySauce,14,ml
+Egg Fried Rice,ChilliSauce,9,ml
+Egg Fried Rice,Cabbage,39,g
+Egg Fried Rice,Carrot,32,g
+Egg Fried Rice,Egg,1,count
+Ghee Roast,DosaBatter,219,g
+Ghee Roast,Ghee,20,ml
+Ghee Roast,CoconutChutney,33,g
+Ghee Roast,Sambar,110,ml
+Gobi Fried Rice,Rice,246,g
+Gobi Fried Rice,Oil,12,ml
+Gobi Fried Rice,Onion,35,g
+Gobi Fried Rice,SpiceMix,4,g
+Gobi Fried Rice,SoySauce,14,ml
+Gobi Fried Rice,ChilliSauce,5,ml
+Gobi Fried Rice,Cabbage,17,g
+Gobi Fried Rice,Carrot,14,g
+Gobi Fried Rice,Gobi,157,g
+Gobi Manchurian,Oil,20,ml
+Gobi Manchurian,Onion,46,g
+Gobi Manchurian,SoySauce,7,ml
+Gobi Manchurian,ChilliSauce,12,ml
+Gobi Manchurian,SchezwanSauce,15,g
+Gobi Manchurian,SpiceMix,3,g
+Gobi Manchurian,Gobi,140,g
+Idly,IdlyBatter,134,g
+Idly,CoconutChutney,41,g
+Idly,Sambar,119,ml
+Kothu Parotta,Parotta,1,count
+Kothu Parotta,Oil,9,ml
+Kothu Parotta,Onion,43,g
+Kothu Parotta,SpiceMix,4,g
+Kothu Parotta,Egg,1,count
+Kushka,Rice,297,g
+Kushka,Oil,23,ml
+Kushka,Onion,37,g
+Kushka,Tomato,40,g
+Kushka,SpiceMix,9,g
+Kushka,Curd,72,ml
+Meals-Non Veg,Rice,320,g
+Meals-Non Veg,Sambar,171,ml
+Meals-Non Veg,Rasam,82,ml
+Meals-Non Veg,Poriyal,131,g
+Meals-Non Veg,Curd,113,ml
+Meals-Non Veg,Pickle,11,g
+Meals-Non Veg,Papad,1,count
+Meals-Veg,Rice,274,g
+Meals-Veg,Sambar,163,ml
+Meals-Veg,Rasam,130,ml
+Meals-Veg,Poriyal,115,g
+Meals-Veg,Curd,122,ml
+Meals-Veg,Pickle,23,g
+Meals-Veg,Papad,1,count
+Mushroom Fried Rice,Rice,288,g
+Mushroom Fried Rice,Oil,11,ml
+Mushroom Fried Rice,Onion,45,g
+Mushroom Fried Rice,SpiceMix,5,g
+Mushroom Fried Rice,SoySauce,6,ml
+Mushroom Fried Rice,ChilliSauce,5,ml
+Mushroom Fried Rice,Cabbage,34,g
+Mushroom Fried Rice,Carrot,19,g
+Mushroom Fried Rice,Mushroom,121,g
+Mutton Chukka,Oil,13,ml
+Mutton Chukka,Onion,32,g
+Mutton Chukka,SpiceMix,4,g
+Mutton Chukka,Mutton,198,g
+Paneer Fried Rice,Rice,301,g
+Paneer Fried Rice,Oil,12,ml
+Paneer Fried Rice,Onion,35,g
+Paneer Fried Rice,SpiceMix,5,g
+Paneer Fried Rice,SoySauce,14,ml
+Paneer Fried Rice,ChilliSauce,8,ml
+Paneer Fried Rice,Cabbage,32,g
+Paneer Fried Rice,Carrot,20,g
+Paneer Fried Rice,Paneer,122,g
+Paneer Manchurian,Oil,17,ml
+Paneer Manchurian,Onion,39,g
+Paneer Manchurian,SoySauce,10,ml
+Paneer Manchurian,ChilliSauce,11,ml
+Paneer Manchurian,SchezwanSauce,24,g
+Paneer Manchurian,SpiceMix,2,g
+Paneer Manchurian,Paneer,184,g
+Parotta,Parotta,1,count
+Parotta,Oil,8,ml
+Prawn Fry,Prawn,195,g
+Prawn Fry,Oil,15,ml
+Prawn Fry,SpiceMix,4,g
+Schezwan Chicken Fried Rice,Rice,260,g
+Schezwan Chicken Fried Rice,Oil,16,ml
+Schezwan Chicken Fried Rice,Onion,23,g
+Schezwan Chicken Fried Rice,SpiceMix,5,g
+Schezwan Chicken Fried Rice,SoySauce,14,ml
+Schezwan Chicken Fried Rice,ChilliSauce,14,ml
+Schezwan Chicken Fried Rice,Cabbage,21,g
+Schezwan Chicken Fried Rice,Carrot,10,g
+Schezwan Chicken Fried Rice,SchezwanSauce,20,g
+Schezwan Chicken Fried Rice,Chicken,80,g
+Veg Fried Rice,Rice,250,g
+Veg Fried Rice,Oil,12,ml
+Veg Fried Rice,Onion,54,g
+Veg Fried Rice,SpiceMix,3,g
+Veg Fried Rice,SoySauce,11,ml
+Veg Fried Rice,ChilliSauce,10,ml
+Veg Fried Rice,Cabbage,18,g
+Veg Fried Rice,Carrot,31,g
+Veg Fried Rice,Capsicum,26,g

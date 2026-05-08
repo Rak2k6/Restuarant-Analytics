@@ -1,10 +1,41 @@
+# Environments
 venv/
+.env
+.venv
+env/
+/bin/
+/lib/
+
+# Python
 __pycache__/
 *.pyc
-.env
-.DS_Store
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.toast
+.cache/
+
+# Node / Frontend
 node_modules/
 dist/
+dist-ssr/
+*.local
+.eslintcache
+.stylelintcache
+.vite/
+
+# ML Models & Data
+Kitchen_eda/models/*.joblib
+Kitchen_eda/models/*.pkl
+Kitchen_eda/dataset/*.bak
+*.log
+
+# IDEs & System
 .idea/
 .vscode/
-Kitchen_eda/dataset/*.bak
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

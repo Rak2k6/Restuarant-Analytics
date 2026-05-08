@@ -75,6 +75,8 @@ def get_ingredient_restock():
         plan = engine.generate_ingredient_restock_plan()
         return {"plan": plan}
     except Exception as e:
+        import traceback
+        traceback.print_exc()
         raise HTTPException(status_code=500, detail=str(e))
 
 @app.get("/mapping")
@@ -87,7 +89,7 @@ def get_mapping():
             print(f"❌ Mapping file not found at: {mapping_file}")
             return {"mapping": []}
             
-        df = pd.read_csv(mapping_file)
+        df = engine._read_dataset(mapping_file)
         return {"mapping": df.to_dict(orient="records")}
     except Exception as e:
          print(f"❌ Error loading mapping: {e}")
@@ -101,7 +103,7 @@ async def upload_file(file: UploadFile = File(...), type: str = "sales"):
         
         # Determine filename based on type
         if type == "sales":
-            filename = "south_indian_restaurant_sales_50k (1).csv" # Keep compatibility with existing code name
+            filename = "sales_data.csv" # Updated from original messy name
         elif type == "mapping":
             filename = "recipe_mapping_generated.csv"
         elif type == "stock":

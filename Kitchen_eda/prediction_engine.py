@@ -17,13 +17,22 @@ class PredictionEngine:
         else:
             source_dir = data_dir
             
-        self.sales_file = os.path.join(source_dir, "south_indian_restaurant_sales_50k (1).csv")
+        self.sales_file = os.path.join(source_dir, "sales_data.csv")
         self.demand_file = os.path.join(source_dir, "daily_item_demand_timeseries.csv")
         
         self.model_dir = os.path.join(data_dir, "models")
         
         if not os.path.exists(self.model_dir):
             os.makedirs(self.model_dir)
+
+    def _read_dataset(self, file_path):
+        try:
+            return pd.read_csv(file_path, encoding='utf-8')
+        except (UnicodeDecodeError, pd.errors.ParserError):
+            try:
+                return pd.read_csv(file_path, encoding='latin1')
+            except (UnicodeDecodeError, pd.errors.ParserError):
+                return pd.read_excel(file_path, engine='openpyxl')
 
     def _load_demand_data(self):
         if not os.path.exists(self.demand_file):
@@ -250,7 +259,11 @@ class PredictionEngine:
         if not os.path.exists(mapping_file):
             return []
             
-        mapping_df = pd.read_csv(mapping_file)
+        if not os.path.exists(mapping_file):
+            return []
+            
+        mapping_df = self._read_dataset(mapping_file)
+
         
         # 3. Merge
         # specific dish forecast -> explode to ingredients
@@ -273,33 +286,62 @@ class PredictionEngine:
         ing_df = pd.DataFrame(ing_forecast_list)
         
         # 2. Get Stock Master
-        stock_file = os.path.join(os.path.dirname(self.demand_file), "ingredient_stock_master.csv")
+        stock_file = os.path.join(os.path.dirname(self.demand_file), "kitchen_item_stock_sheet.xlsx")
         if not os.path.exists(stock_file):
             return []
             
-        stock_df = pd.read_csv(stock_file)
+        stock_df = self._read_dataset(stock_file)
+        
+        # Normalize column names
+        stock_df.columns = [c.strip().lower().replace(' ', '_') for c in stock_df.columns]
         
         # 3. Join Stock Info to Forecast
-        # stock_df: ingredient, unit, shelf_life_days, current_stock_qty
+        # kitchen_item_stock_sheet.xlsx has 'item_name', map to 'ingredient'
+        stock_dict = stock_df.set_index("item_name").to_dict(orient="index")
+
+        plan = []
+        # The ing_forecast_list contains daily forecasts for each ingredient
+        # We need to aggregate the forecast for the entire period (e.g., 7 days)
+        # and then compare with current stock.
+        
+        # Aggregate ingredient forecast by ingredient and unit for the entire forecast period
+        # This assumes we want to check total usage over the forecast period against current stock
+        # If daily reorder is needed, the logic would be different.
+        
+        # For this plan, let's assume we want to know total usage over the next 7 days
+        # and compare it to current stock, considering shelf life.
+        
+        # First, sum up the predicted usage for each ingredient over the entire forecast period
+        # (or within shelf life, as per original logic)
+        
+        # The original logic was more sophisticated, considering shelf life.
+        # The provided edit seems to simplify it to a daily check or a different aggregation.
+        # Let's try to adapt the original logic with the new stock file structure and column names.
+        
+        # stock_df: item_name, unit, shelf_life_days, current_stock_qty
         
         results = []
         
-        unique_ingredients = stock_df["ingredient"].unique()
+        unique_ingredients_in_stock = stock_df["item_name"].unique() # Use item_name from stock_df
         
-        for ing in unique_ingredients:
-            # Filter stock info
-            stock_info = stock_df[stock_df["ingredient"] == ing].iloc[0]
-            current_stock = stock_info["current_stock_qty"]
-            shelf_life = stock_info["shelf_life_days"]
-            unit = stock_info["unit"]
+        for ing in unique_ingredients_in_stock:
+            # Filter stock info using 'item_name'
+            stock_info = stock_dict.get(ing, {})
+            current_stock = stock_info.get("current_stock_qty", 0)
             
-            # Filter forecast
+            # Default shelf life if not in file
+            shelf_life = stock_info.get("shelf_life_days", 7)
+            
+            # Filter forecast for this ingredient (which is 'ingredient' in ing_df)
             ing_forecast = ing_df[ing_df["ingredient"] == ing].sort_values("forecast_date")
             
             if ing_forecast.empty:
                 continue
                 
-            # SHELF LIFE LOGIC
+            # Use unit from forecast (row) instead of stock file
+            unit = ing_forecast["unit"].iloc[0]
+                
+            # SHELF LIFE LOGIC (retained from original)
             # We only CARE about usage within the shelf life window.
             # E.g. if shelf_life is 2 days, we only care if we run out in next 2 days.
             # But usually reorder logic is: Do we have enough stock to cover X period?
@@ -331,11 +373,12 @@ class PredictionEngine:
 
     def get_eda_stats(self):
         try:
-           df = pd.read_csv(self.sales_file)
-        except Exception:
+           df = self._read_dataset(self.sales_file)
+        except Exception as e:
+           print(f"Error loading sales data: {e}")
            return {"error": "Sales data not found"}
            
-        df.columns = [c.lower().replace(' ', '_') for c in df.columns]
+        df.columns = [c.strip().lower().replace(' ', '_') for c in df.columns]
         
         total_revenue = float(df['total_price'].sum())
         top_categories = df.groupby('item_category')['total_price'].sum().sort_values(ascending=False).head(5).to_dict()
